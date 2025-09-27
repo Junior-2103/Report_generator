@@ -1,0 +1,13 @@
+.git
+.env
+.venv
+__pycache__
+tests
+*.pyc
+*.pyo
+*.log
+*.csv
+*.json
+a.py
+README.md
+relatorios.db  # Se não quiser copiar o DB local (pra prod, monte volume)
